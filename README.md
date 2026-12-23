@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="skullman: Real Skullman" width="100%">
+<img src="assets/banner.png" alt="skullman: Games and Windows tools" width="100%">
 
 안녕하세요, **skullman**입니다. 게임과 게이머용 Windows 프로그램을 만듭니다.
 
