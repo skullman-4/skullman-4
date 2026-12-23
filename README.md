@@ -2,12 +2,12 @@
 
 **크큭… 내 오른손의 컴파일러가 날뛰기 시작했다.**
 
-## 공개 프로젝트
+## Public projects
 
-| 프로젝트 | 소개 |
+| Project | About |
 |---|---|
-| [**whipgg**](https://github.com/skullman-4/whip) | VALORANT·리그 오브 레전드용 무료 오픈소스 도우미. 전적, 인게임 정보, 자동 밴픽, 미니맵 타이머 · [whipgg.com](https://whipgg.com) |
-| [**WinMaxer**](https://github.com/skullman-4/winmaxer-releases) | Windows 게임 성능 최적화 프로그램. 바꾼 설정은 기록해 두고 되돌릴 수 있습니다 (테스트 버전) |
+| [**whipgg**](https://github.com/skullman-4/whip) | Free, open-source companion for VALORANT and League of Legends: match stats, in-game info, auto ban/pick and minimap timers · [whipgg.com](https://whipgg.com) |
+| [**WinMaxer**](https://github.com/skullman-4/winmaxer-releases) | Game performance optimizer for Windows. Every setting it changes is logged and can be undone (test version) |
 
 ## 사용하는 기술
 
