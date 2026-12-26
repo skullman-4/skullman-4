@@ -8,6 +8,7 @@
 |---|---|
 | [**whipgg**](https://github.com/skullman-4/whip) | Free, open-source companion for VALORANT and League of Legends: match stats, in-game info, auto ban/pick and minimap timers · [whipgg.com](https://whipgg.com) |
 | [**WinMaxer**](https://github.com/skullman-4/winmaxer-releases) | Game performance optimizer for Windows. Every setting it changes is logged and can be undone (test version) |
+| [**deadlock-mod-manager-ko**](https://github.com/skullman-4/deadlock-mod-manager-ko) | Unofficial Korean edition of [Deadlock Mod Manager](https://github.com/deadlock-mod-manager/deadlock-mod-manager), a mod manager for Valve's Deadlock |
 
 ## Tech stack
 
